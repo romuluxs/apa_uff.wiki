@@ -1,6 +1,6 @@
 ## Escrita de Código
 
-O padrão para escrita de código adotado é o camel case, exemplo:
+O padrão para escrita de código adotado, exemplo:
 * `int variable_example = 42;`
 * `void my_method_example(char* some_argument) { ... }`
 
