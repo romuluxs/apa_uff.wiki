@@ -1,4 +1,4 @@
-No terminal do linux(ubuntu, ctrl + t) 
+No terminal do linux (no ubuntu ctrl + t) 
 
 Para compilar:
 > $ gcc busca.c -o busca
